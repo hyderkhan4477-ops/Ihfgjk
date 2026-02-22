@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Video + Links</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  margin:0;
+  background:#000;
+  font-family:sans-serif;
+}
+
+/* VIDEO BOX */
+#videoBox{
+  position:sticky;
+  top:0;
+  width:100%;
+  max-width:420px;
+  height:220px;
+  margin:auto;
+  background:#000;
+  z-index:10;
+}
+
+#videoBox video{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+/* SPINNER */
+#spinner{
+  position:absolute;
+  inset:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:#000;
+}
+
+.loader{
+  width:45px;
+  height:45px;
+  border:4px solid rgba(255,255,255,.3);
+  border-top:4px solid #fff;
+  border-radius:50%;
+  animation:spin 1s linear infinite;
+}
+
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* LINKS SECTION */
+#page2{
+  display:none;
+  padding:10px;
+}
+
+.ad{
+  height:300px;
+  margin-bottom:15px;
+}
+
+iframe{
+  width:100%;
+  height:100%;
+  border:0;
+}
+</style>
+</head>
+
+<body>
+
+<!-- VIDEO -->
+<div id="videoBox">
+  <video id="vid" muted playsinline preload="auto" controls>
+    <source src="https://files.catbox.moe/tpbwmo.mp4" type="video/mp4">
+  </video>
+
+  <div id="spinner">
+    <div class="loader"></div>
+  </div>
+</div>
+
+<!-- LINKS BELOW -->
+<div id="page2">
+  <div class="ad"><iframe src="https://coralcanarydepend.com/dart77r8q8?key=c12035f7d2c042134a272ea89e5fe879"></iframe></div>
+  <div class="ad"><iframe src="https://coralcanarydepend.com/dart77r8q8?key=c12035f7d2c042134a272ea89e5fe879"></iframe></div>
+  <div class="ad"><iframe src="https://coralcanarydepend.com/dart77r8q8?key=c12035f7d2c042134a272ea89e5fe879"></iframe></div>
+  <div class="ad"><iframe src="https://coralcanarydepend.com/dart77r8q8?key=c12035f7d2c042134a272ea89e5fe879"></iframe></div>
+  <div class="ad"><iframe src="https://coralcanarydepend.com/dart77r8q8?key=c12035f7d2c042134a272ea89e5fe879"></iframe></div>
+  <div class="ad"><iframe src="https://coralcanarydepend.com/dart77r8q8?key=c12035f7d2c042134a272ea89e5fe879"></iframe></div>
+  <div class="ad"><iframe src="https://coralcanarydepend.com/dart77r8q8?key=c12035f7d2c042134a272ea89e5fe879"></iframe></div>
+  <div class="ad"><iframe src="https://coralcanarydepend.com/dart77r8q8?key=c12035f7d2c042134a272ea89e5fe879"></iframe></div>
+  <div class="ad"><iframe src="https://coralcanarydepend.com/dart77r8q8?key=c12035f7d2c042134a272ea89e5fe879"></iframe></div>
+  <div class="ad"><iframe src="https://coralcanarydepend.com/dart77r8q8?key=c12035f7d2c042134a272ea89e5fe879"></iframe></div>
+</div>
+
+<script>
+const v = document.getElementById("vid");
+const spinner = document.getElementById("spinner");
+let opened = false;
+
+/* Spinner hide + autoplay */
+setTimeout(()=>{
+  v.play().catch(()=>{});
+  spinner.style.display = "none";
+},700);
+
+/* Video Click → Show Links Below */
+v.addEventListener("click",()=>{
+  if(opened) return;
+  opened = true;
+  document.getElementById("page2").style.display = "block";
+});
+</script>
+
+</body>
+</html>
